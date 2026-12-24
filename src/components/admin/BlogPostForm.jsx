@@ -56,7 +56,7 @@ import {
   SelectValue,
 } from "@/components/ui/select";
 import { useToast } from "@/hooks/use-toast";
-import { useFormDraft } from "@/hooks/use-form-draft";
+import { useFormDraft } from "@/components/admin/use-form-draft";
 
 // Tiptap imports
 import { useEditor, EditorContent } from "@tiptap/react";
