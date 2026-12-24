@@ -8,7 +8,7 @@ const products = [
   {
     id: "groweasy",
     name: "GrowEasy",
-    tagline: "Invoicing and finances for small businesses.",
+    tagline: "Invoicing, finances & online store for small businesses.",
     description:
       "Create branded invoices and quotes, track payments, and run payroll — without spreadsheets.",
     url: "https://groweasy.com.ng",
