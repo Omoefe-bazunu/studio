@@ -3,7 +3,7 @@
 import * as React from "react";
 
 // Files can't go in localStorage. The *Src URLs aren't typed by the user,
-// and picking a file blanks them, so they aren't saved either.
+// and picking a file blanks them, so they aren't saved either..
 const EXCLUDED = ["imageFile", "authorImageFile", "imageSrc", "authorImageSrc"];
 
 const normalize = (value) =>
