@@ -91,7 +91,7 @@ export default function Footer() {
             <div className="space-y-3 text-sm text-slate-300">
               <p>Olughor Avenue, Ugbomro, Delta State, Nigeria</p>
               <p className="hover:text-[#6B46C1] transition-colors">
-                <a href="mailto:info@higher.com.ng">
+                <a href="mailto:info@higherenterprises.co.uk">
                   info@higherenterprises.co.uk
                 </a>
               </p>
