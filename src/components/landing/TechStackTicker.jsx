@@ -16,7 +16,7 @@ export default function TechStackTicker() {
     // { icon: Smartphone, text: "APPS PEOPLE" },
     { icon: Layers, text: "APPS BUILT TO SCALE" },
     { icon: ShoppingCart, text: "ADS THAT CONVERT" },
-    { icon: Zap, text: "HIGH PERFROMANCE" },
+    { icon: Zap, text: "HIGH PERFORMANCE" },
     { icon: Globe, text: "GLOBAL AUDIENCE" },
   ];
 
